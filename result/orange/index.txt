@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+9:I[484,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[484,[],"$c"]
+f:"MetadataBoundary"
+10:I[484,[],"$f"]
+12:I[7123,[],"default",1]
+:HL["/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"catId","t":"d","k":"orange","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"result","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","result","orange",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"21BqkS4n3mPROIWghdHuY"}
+13:"static/chunks/617-245b8e62d28167dd.js"
+14:"static/chunks/626-cd1d9edcf831b2bf.js"
+15:"static/chunks/426-d2c1f16e67967921.js"
+16:"static/chunks/app/result/%5BcatId%5D/page-6e34632da310c060.js"
+17:"CatResultExperience"
+18:I[1612,["617","$13","626","$14","426","$15","692","$16"],"$17"]
+5:C
+8:["$","$L18",null,{"cat":{"id":"orange","name":"橘猫","englishName":"The Sunny Epicurean","title":"快乐生活家","code":"01","keywords":["快乐","随性","乐天派"],"summary":"你很会把普通的一天，过成一场小型庆祝。","analysis":"你天生懂得为生活留一点甜。比起复杂的人际算计，你更愿意把注意力放在眼前的好天气、一顿好吃的和舒服的沙发。你的松弛不是没有追求，而是知道不必凡事绷紧。身边的人常被你这种不费力气的快乐感染，也更容易在你旁边放下防备。","social":"在关系中，你是那个自带暖场效果的人。你不喜欢沉重的关系，也不爱把情绪绕成死结。你愿意分享快乐，也愿意在朋友低落时用轻松的方式陪伴。只是你偶尔会把不开心藏起来，免得破坏气氛。","love":"恋爱里的你需要轻松和被回应。你会主动制造快乐，也希望对方愿意陪你吃、玩、发呆。你不太喜欢猜心游戏，更看重相处时的自在感。如果关系让你长期紧绷，你会慢慢退回自己的舒适区。","hidden":"看起来什么都不在意，其实你记得很多细节，只是习惯用玩笑带过。","quote":"把日子过得开心一点，也是一种了不起的本事。","accent":"#e9a04f","softAccent":"#f3d7a7","deepAccent":"#7d4b20","symbol":"sun"}}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2ecdf"}]]
+19:I[6869,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"橘猫 · 快乐生活家｜测测你是什么猫咪？"}],["$","meta","1",{"name":"description","content":"你很会把普通的一天，过成一场小型庆祝。"}],["$","meta","2",{"name":"application-name","content":"INNER ATLAS"}],["$","link","3",{"rel":"icon","href":"/cat-test.github.io/icon.svg?15d9ea9c65be9096","type":"image/svg+xml","sizes":"any"}],["$","$L19","4",{}]]

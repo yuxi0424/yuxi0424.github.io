@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+c:"static/chunks/617-245b8e62d28167dd.js"
+d:"static/chunks/626-cd1d9edcf831b2bf.js"
+e:"static/chunks/426-d2c1f16e67967921.js"
+f:"static/chunks/app/result/%5BcatId%5D/page-6e34632da310c060.js"
+10:"CatResultExperience"
+11:I[1612,["617","$c","626","$d","426","$e","692","$f"],"$10"]
+12:I[484,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[484,[],"$16"]
+18:"MetadataBoundary"
+19:I[484,[],"$18"]
+1a:I[6869,[],"IconMark"]
+:HL["/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","style"]
+5:X
+8:X
+8:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"cat":{"id":"ragdoll","name":"布偶猫","englishName":"The Velvet Heart","title":"温柔治愈者","code":"02","keywords":["温柔","共情","依赖"],"summary":"你总能接住别人的情绪，也希望自己被温柔接住。","analysis":"你对情绪的变化很敏感，常常在别人开口前就察觉到气氛不对。你愿意照顾、倾听，也容易把重要的人放在心上。你并不是没有主见，只是更希望关系里有柔软和回应。你需要被稳定地爱着，才会安心舒展自己。","social":"你是朋友眼里很可靠的倾听者，擅长让别人感到被理解。你不一定热衷大型社交，却会在熟悉的小圈子里投入很多。你有时会因为太在意别人的感受而忽略自己，也需要学会把边界说出来。","love":"恋爱里的你温柔而投入，喜欢亲密、回应和明确的偏爱。你会记住对方的小习惯，也期待被同样珍惜。你不擅长冷处理，沉默会让你不安。最适合你的关系，是既能亲近，也允许你安心做自己。","hidden":"你常常先照顾身边所有人，轮到自己时却只会轻轻说一句“没关系”。","quote":"温柔不是没有锋芒，而是选择把柔软留给值得的人。","accent":"#dba49d","softAccent":"#f0d5d0","deepAccent":"#6c3d45","symbol":"heart"}}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$5"}}]]
+9:[["children",{"s":{"n":"catId","t":"d","k":"ragdoll","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$8","s":"$5"},"c":"$Qb"}]]
+6:[["children",{"s":"result","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2ecdf"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"布偶猫 · 温柔治愈者｜测测你是什么猫咪？"}],["$","meta","1",{"name":"description","content":"你总能接住别人的情绪，也希望自己被温柔接住。"}],["$","meta","2",{"name":"application-name","content":"INNER ATLAS"}],["$","link","3",{"rel":"icon","href":"/cat-test.github.io/icon.svg?15d9ea9c65be9096","type":"image/svg+xml","sizes":"any"}],["$","$L1a","4",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$5"}},"u":"$@1c","b":"21BqkS4n3mPROIWghdHuY"}
+14:null
+5:300
+1c:true
+5:C
+a:"$undefined"
+7:"$undefined"
+4:"$undefined"
+1b:"$undefined"
+15:"$undefined"

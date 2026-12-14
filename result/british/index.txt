@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+9:I[484,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[484,[],"$c"]
+f:"MetadataBoundary"
+10:I[484,[],"$f"]
+12:I[7123,[],"default",1]
+:HL["/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"catId","t":"d","k":"british","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"result","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","result","british",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"21BqkS4n3mPROIWghdHuY"}
+13:"static/chunks/617-245b8e62d28167dd.js"
+14:"static/chunks/626-cd1d9edcf831b2bf.js"
+15:"static/chunks/426-d2c1f16e67967921.js"
+16:"static/chunks/app/result/%5BcatId%5D/page-6e34632da310c060.js"
+17:"CatResultExperience"
+18:I[1612,["617","$13","626","$14","426","$15","692","$16"],"$17"]
+5:C
+8:["$","$L18",null,{"cat":{"id":"british","name":"英短猫","englishName":"The Still Waters","title":"淡定观察家","code":"05","keywords":["稳定","慢热","理性"],"summary":"你有自己的节奏，不急着靠近，也不轻易被打乱。","analysis":"你习惯先观察环境和人，再决定自己的位置。你不容易被热闹带着走，也不喜欢情绪化的表达。稳定、清晰和可预期会让你安心。你看起来淡定，其实并非没有感受，只是更愿意先把事情想明白。你的慢热是一种筛选，筛出真正值得靠近的人。","social":"你在社交里不抢眼，却常常是让人安心的存在。你偏好熟悉的小圈子，不喜欢被迫营业，也不爱参与无意义的比较。你会默默记住别人的需要，却不太主动表达自己。对你来说，关系质量永远比数量重要。","love":"恋爱里的你慢热、理性，也很重视日常里的稳定。你不擅长轰轰烈烈的表达，更习惯用一致的行动证明在意。你需要时间建立信任，也希望对方尊重你的节奏。一旦确定，你会把关系放进长期计划里。","hidden":"你总说顺其自然，心里其实早就把每一种可能都仔仔细细推演了一遍。","quote":"不必急着抵达，按自己的节奏走，也是一种清醒。","accent":"#92abb0","softAccent":"#c8d7d8","deepAccent":"#40585d","symbol":"circle"}}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2ecdf"}]]
+19:I[6869,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"英短猫 · 淡定观察家｜测测你是什么猫咪？"}],["$","meta","1",{"name":"description","content":"你有自己的节奏，不急着靠近，也不轻易被打乱。"}],["$","meta","2",{"name":"application-name","content":"INNER ATLAS"}],["$","link","3",{"rel":"icon","href":"/cat-test.github.io/icon.svg?15d9ea9c65be9096","type":"image/svg+xml","sizes":"any"}],["$","$L19","4",{}]]

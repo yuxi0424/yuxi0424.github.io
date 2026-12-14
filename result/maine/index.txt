@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+9:I[484,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[484,[],"$c"]
+f:"MetadataBoundary"
+10:I[484,[],"$f"]
+12:I[7123,[],"default",1]
+:HL["/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"catId","t":"d","k":"maine","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"result","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","result","maine",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"21BqkS4n3mPROIWghdHuY"}
+13:"static/chunks/617-245b8e62d28167dd.js"
+14:"static/chunks/626-cd1d9edcf831b2bf.js"
+15:"static/chunks/426-d2c1f16e67967921.js"
+16:"static/chunks/app/result/%5BcatId%5D/page-6e34632da310c060.js"
+17:"CatResultExperience"
+18:I[1612,["617","$13","626","$14","426","$15","692","$16"],"$17"]
+5:C
+8:["$","$L18",null,{"cat":{"id":"maine","name":"缅因猫","englishName":"The Quiet Guardian","title":"可靠守护者","code":"06","keywords":["自信","可靠","责任感"],"summary":"你习惯站在重要的人身边，把安全感变成具体的行动。","analysis":"你身上有一种不动声色的可靠感。遇到问题时，你会先判断情况，再寻找能真正解决它的办法。你不太爱夸张表达，却会用行动承担起在意的人和事。你的自信来自准备和判断，而不是声音大小。你愿意保护别人，也需要别人记得，你同样可以偶尔依靠别人。","social":"在朋友之间，你常常是那个可以托底的人。你愿意给建议、提供帮助，也会在关键时刻站出来。你不喜欢空洞的安慰，更相信实际行动。只是你有时会把责任揽得太自然，让别人忘了你也需要被照顾。","love":"恋爱里的你认真、稳定，习惯用解决问题来表达爱。你会替对方考虑现实层面的事，也愿意为关系承担责任。你不太常说甜言蜜语，却会把承诺落实在细节里。你需要一个懂得欣赏你可靠，也愿意照顾你柔软面的人。","hidden":"你总是那个默默照顾别人的人，偶尔也偷偷希望有人替你拿一次主意。","quote":"真正的强大，不是永远不累，而是累了也愿意让人靠近。","accent":"#ae8764","softAccent":"#ddc7ae","deepAccent":"#5c3d26","symbol":"shield"}}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2ecdf"}]]
+19:I[6869,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"缅因猫 · 可靠守护者｜测测你是什么猫咪？"}],["$","meta","1",{"name":"description","content":"你习惯站在重要的人身边，把安全感变成具体的行动。"}],["$","meta","2",{"name":"application-name","content":"INNER ATLAS"}],["$","link","3",{"rel":"icon","href":"/cat-test.github.io/icon.svg?15d9ea9c65be9096","type":"image/svg+xml","sizes":"any"}],["$","$L19","4",{}]]

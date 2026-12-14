@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+9:I[484,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[484,[],"$c"]
+f:"MetadataBoundary"
+10:I[484,[],"$f"]
+12:I[7123,[],"default",1]
+:HL["/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"catId","t":"d","k":"calico","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"result","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","result","calico",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cat-test.github.io/_next/static/css/caefc6ed6ddddfc1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"21BqkS4n3mPROIWghdHuY"}
+13:"static/chunks/617-245b8e62d28167dd.js"
+14:"static/chunks/626-cd1d9edcf831b2bf.js"
+15:"static/chunks/426-d2c1f16e67967921.js"
+16:"static/chunks/app/result/%5BcatId%5D/page-6e34632da310c060.js"
+17:"CatResultExperience"
+18:I[1612,["617","$13","626","$14","426","$15","692","$16"],"$17"]
+5:C
+8:["$","$L18",null,{"cat":{"id":"calico","name":"三花猫","englishName":"The Living Collage","title":"多面艺术家","code":"07","keywords":["灵动","多变","创造力"],"summary":"你不愿意被一种标签框住，独特本身就是你的语言。","analysis":"你身上有很多看似不同的侧面，它们并不矛盾，而是共同组成了完整的你。你对美感和细节有自己的判断，也喜欢用独特的方式表达想法。你偶尔善变，是因为世界在你眼里总有新的可能。你不愿为了合群抹平自己，更愿意在自由里找到属于自己的秩序。","social":"你在人群中不一定最吵，却常常是最有记忆点的那一个。你愿意和有趣的人交流，也能欣赏不同的生活方式。你重视真实，不喜欢被迫套进某种角色。你的关系圈可能不大，但每个人都见过你不同的切面。","love":"恋爱里的你有浪漫和审美，也需要足够的自由空间。你会用小心思制造独特回忆，但不喜欢被控制或反复试探。你希望对方欣赏你的多面，而不是只喜欢你最乖的那一面。被理解时，你会给出非常真诚的回应。","hidden":"你看起来随性又洒脱，其实对真正喜欢的人和事，有着很固执的坚持。","quote":"我不需要被装进一个标准答案里，我本来就有很多种颜色。","accent":"#d69558","softAccent":"#eed4b6","deepAccent":"#74472a","symbol":"flower"}}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2ecdf"}]]
+19:I[6869,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"三花猫 · 多面艺术家｜测测你是什么猫咪？"}],["$","meta","1",{"name":"description","content":"你不愿意被一种标签框住，独特本身就是你的语言。"}],["$","meta","2",{"name":"application-name","content":"INNER ATLAS"}],["$","link","3",{"rel":"icon","href":"/cat-test.github.io/icon.svg?15d9ea9c65be9096","type":"image/svg+xml","sizes":"any"}],["$","$L19","4",{}]]
